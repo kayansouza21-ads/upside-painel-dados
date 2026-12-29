@@ -1,0 +1,5 @@
+.senha-painel.txt
+*.key
+sa*.json
+*credentials*
+.env*
